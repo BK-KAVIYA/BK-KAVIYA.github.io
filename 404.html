@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page not found | Baladurage Kavinda</title>
+    <meta name="robots" content="noindex">
+    <link href="/assets/images/favicon.png" rel="icon">
+    <link rel="preload" href="/assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <style>
+        .not-found {
+            min-height: calc(100vh - var(--header-h));
+            display: grid;
+            align-content: center;
+            gap: 1.25rem;
+            padding-block: 4rem;
+        }
+
+        .not-found h1 {
+            font-size: var(--step-hero);
+            font-weight: 850;
+            line-height: .9;
+            letter-spacing: -.045em;
+        }
+
+        .not-found h1 span {
+            display: block;
+            color: var(--accent);
+        }
+
+        .not-found p {
+            max-width: 40ch;
+            color: var(--muted);
+            font-size: var(--step-1);
+        }
+
+        .not-found .hero-actions {
+            margin-top: .75rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="/" aria-label="Baladurage Kavinda, home">
+                <img src="/assets/images/favicon.png" alt="" width="36" height="39">
+                <span>Kavinda</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="wrap not-found">
+        <h1>404<span>Page not found</span></h1>
+        <p>This address doesn’t exist. Everything on this site now lives on a single page: projects, experience
+            and how to get in touch.</p>
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="/">Go to the home page</a>
+            <a class="btn btn-ghost" href="/#projects">See projects</a>
+        </div>
+    </main>
+</body>
+
+</html>

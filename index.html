@@ -2,1389 +2,869 @@
 <html lang="en">
 
 <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Baladurage Kavinda | Software Engineer | ICT Graduate Sri Lanka</title>
+    <title>Baladurage Kavinda | Back-End Software Engineer, Sri Lanka</title>
 
     <meta name="description"
-        content="Official portfolio of Baladurage Kavinda, a Software Engineer and ICT graduate from Sri Lanka, specializing in Java, Spring Boot, Angular, web development, and machine learning.">
-
+        content="Baladurage Kavinda, back-end software engineer at Treinetic in Sri Lanka, building FlowPilot and Corewatch with Spring Boot and Python. Founder of Toolls.">
     <meta name="keywords"
-        content="Baladurage Kavinda, Kavinda, Baladurage Kavinda Software Engineer, Software Engineer Sri Lanka, Java Developer Sri Lanka, Spring Boot Developer, Angular Developer, ICT Graduate Sri Lanka, University of Ruhuna, Portfolio">
-
+        content="Baladurage Kavinda, Kavinda, Baladurage Kavinda Software Engineer, Software Engineer Sri Lanka, Java Developer Sri Lanka, Spring Boot Developer, Back-End Developer, ICT Graduate Sri Lanka, University of Ruhuna, Portfolio">
     <meta name="author" content="Baladurage Kavinda">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#EEF1EC" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0E1412" media="(prefers-color-scheme: dark)">
 
-    <meta property="og:title" content="Baladurage Kavinda | Software Engineer">
+    <meta property="og:site_name" content="Baladurage Kavinda">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Baladurage Kavinda | Back-End Software Engineer">
     <meta property="og:description"
-        content="Portfolio of Baladurage Kavinda, Software Engineer and ICT graduate from Sri Lanka.">
-    <meta property="og:url" content="https://kavinda.top">
+        content="Back-end software engineer at Treinetic building FlowPilot and Corewatch, founder of Toolls, and gold-medal ICT graduate from the University of Ruhuna.">
+    <meta property="og:url" content="https://kavinda.top/">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kavinda.top/assets/images/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Baladurage Kavinda, software engineer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Baladurage Kavinda | Back-End Software Engineer">
+    <meta name="twitter:description"
+        content="Back-end software engineer at Treinetic building FlowPilot and Corewatch, founder of Toolls.">
+    <meta name="twitter:image:alt" content="Baladurage Kavinda, software engineer">
+    <meta name="twitter:image" content="https://kavinda.top/assets/images/og.jpg">
 
     <link rel="canonical" href="https://kavinda.top/">
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Baladurage Kavinda",
-      "url": "https://kavinda.top",
-      "jobTitle": "Software Engineer",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "Sri Lanka"
-      },
-      "sameAs": [
-        "https://github.com/BK-KAVIYA",
-        "https://www.linkedin.com/in/baladurage-kavinda"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://kavinda.top/#website",
+          "url": "https://kavinda.top/",
+          "name": "Baladurage Kavinda",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://kavinda.top/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://kavinda.top/#profile",
+          "url": "https://kavinda.top/",
+          "name": "Baladurage Kavinda | Back-End Software Engineer, Sri Lanka",
+          "isPartOf": { "@id": "https://kavinda.top/#website" },
+          "mainEntity": { "@id": "https://kavinda.top/#person" },
+          "dateModified": "2026-12-14"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://kavinda.top/#person",
+          "name": "Baladurage Kavinda",
+          "url": "https://kavinda.top/",
+          "image": "https://kavinda.top/assets/images/portrait.jpg",
+          "jobTitle": "Full-Stack Developer (Back-End)",
+          "description": "Back-end software engineer building Spring Boot and Python services, REST APIs and cloud integrations.",
+          "worksFor": { "@type": "Organization", "name": "Treinetic (Pvt) Ltd" },
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Ruhuna" },
+          "address": { "@type": "PostalAddress", "addressLocality": "Matara", "addressCountry": "LK" },
+          "knowsAbout": ["Java", "Spring Boot", "Python", "Flask", "Django", "REST APIs", "Microservices", "MongoDB", "MySQL", "AWS", "Docker", "LLM applications"],
+          "sameAs": [
+            "https://github.com/BK-KAVIYA",
+            "https://www.linkedin.com/in/baladurage-kavinda",
+            "https://www.hackerrank.com/profile/BK_KAVIYA"
+          ]
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Toolls",
+          "url": "https://toolls.io",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web",
+          "creator": { "@id": "https://kavinda.top/#person" }
+        }
       ]
     }
     </script>
 
-    <!-- Favicons -->
-    <link href="assets/images/favicon.png" rel="icon" alt="Baladurage Kavinda">
-    <link href="assets/images/favicon.png" rel="apple-touch-icon" alt="Baladurage Kavinda">
-    <!-- google font -->
-    <link href="//fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
-    <!-- CSS Style link -->
-    <link rel="stylesheet" href="assets/css/style-starter.css">
+    <!-- Set theme before paint to avoid a flash -->
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
 
-    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="assets/images/favicon.png" rel="icon">
+    <link href="assets/images/favicon.png" rel="apple-touch-icon">
 
-    <!-- Custom Achievements Styles -->
-    <style>
-        .achievement-img-container {
-            width: 100%;
-            margin-bottom: 20px;
-            position: relative;
-        }
-
-        .achievement-img {
-            width: 100%;
-            height: 250px;
-            object-fit: cover;
-            border-radius: 8px;
-            transition: transform 0.3s ease;
-        }
-
-        .achievement-card:hover .achievement-img {
-            transform: scale(1.02);
-        }
-
-        .achievement-img-placeholder {
-            width: 100%;
-            height: 250px;
-            background: rgba(0, 0, 0, 0.02);
-            border: 2px dashed rgba(0, 0, 0, 0.1);
-            border-radius: 8px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: var(--font-color, #777777);
-            gap: 8px;
-            font-size: 13px;
-            transition: all 0.3s ease;
-        }
-
-        [data-theme='dark'] .achievement-img-placeholder {
-            background: rgba(255, 255, 255, 0.02);
-            border-color: rgba(255, 255, 255, 0.08);
-            color: #b7b7b7;
-        }
-
-        .achievement-card:hover .achievement-img-placeholder {
-            border-color: var(--primary-color, #ff6b6b);
-            background: rgba(255, 107, 107, 0.04);
-            color: var(--primary-color, #ff6b6b);
-        }
-
-        .achievement-img-placeholder i {
-            font-size: 24px;
-            transition: transform 0.3s ease;
-        }
-
-        .achievement-card:hover .achievement-img-placeholder i {
-            transform: scale(1.1);
-        }
-
-        .achievement-card {
-            background: var(--bg-color, #ffffff);
-            border: 1px solid var(--border-color-light, rgba(0, 0, 0, 0.08));
-            padding: 40px 30px;
-            transition: all 0.3s ease-in-out;
-            border-radius: 12px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            position: relative;
-            overflow: hidden;
-        }
-
-        [data-theme='dark'] .achievement-card {
-            background: #1b1e21;
-            border-color: rgba(255, 255, 255, 0.05);
-            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
-        }
-
-        .achievement-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-            border-color: var(--primary-color, #ff6b6b);
-        }
-
-        [data-theme='dark'] .achievement-card:hover {
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
-        }
-
-        .achievement-card::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 4px;
-            height: 100%;
-            background: transparent;
-            transition: all 0.3s ease;
-        }
-
-        .achievement-card:hover::before {
-            background: var(--primary-color, #ff6b6b);
-        }
-
-        .achievement-icon {
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 24px;
-            margin-bottom: 25px;
-            transition: all 0.3s ease;
-        }
-
-        .achievement-card:hover .achievement-icon {
-            transform: scale(1.1) rotate(5deg);
-        }
-
-        .achievement-img-container .achievement-icon {
-            position: absolute;
-            bottom: -15px;
-            right: 15px;
-            margin-bottom: 0;
-            z-index: 2;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-            border: 2px solid var(--bg-color, #ffffff);
-        }
-
-        .achievement-img-container .achievement-icon::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: var(--bg-color, #ffffff);
-            border-radius: 50%;
-            z-index: -1;
-        }
-
-        .icon-gold {
-            background: rgba(255, 193, 7, 0.15);
-            color: #ffc107;
-        }
-
-        .icon-silver {
-            background: rgba(108, 117, 125, 0.15);
-            color: #6c757d;
-        }
-
-        .icon-bronze {
-            background: rgba(220, 53, 69, 0.15);
-            color: #dc3545;
-        }
-
-        .icon-blue {
-            background: rgba(13, 110, 253, 0.15);
-            color: #0d6efd;
-        }
-
-        .icon-orange {
-            background: rgba(253, 126, 20, 0.15);
-            color: #fd7e14;
-        }
-
-        .icon-green {
-            background: rgba(40, 167, 69, 0.15);
-            color: #28a745;
-        }
-
-        .achievement-card h4 {
-            font-size: 20px;
-            font-weight: 600;
-            margin-bottom: 8px;
-            color: var(--heading-color, #333333);
-            transition: color 0.3s ease;
-        }
-
-        .achievement-card:hover h4 {
-            color: var(--primary-color, #ff6b6b);
-        }
-
-        .achievement-card .institution {
-            font-size: 13px;
-            font-weight: 500;
-            color: var(--primary-color, #ff6b6b);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 15px;
-        }
-
-        .achievement-card .description {
-            font-size: 14.5px;
-            line-height: 1.6;
-            color: var(--font-color, #666666);
-        }
-
-        .services .icon-box {
-            height: 100%;
-            width: 100%;
-        }
-    </style>
+    <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/images/portrait.webp" as="image" type="image/webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
-<body>
-    <!-- header -->
-    <header id="site-header" class="fixed-top">
-        <div class="container">
-            <nav class="navbar navbar-expand-lg navbar-light">
-                <a class="navbar" href="index.html">
-                    <image src="assets/images/favicon.png" alt="Baladurage Kavinda" style="width: 50px; height: 50px;">
-                </a>
-                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon fa icon-expand fa-bars"></span>
-                    <span class="navbar-toggler-icon fa icon-close fa-times"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarScroll">
-                    <ul class="navbar-nav mx-auto my-2 my-lg-0 navbar-nav-scroll">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#resume">Resume</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#achievements">Achievements</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#progress">Skills</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#gallery">Portfolio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">Contact</a>
-                        </li>
-                    </ul>
-                    <form action="#search" method="GET" class="d-flex search-header">
-                        <input class="form-control" type="search" placeholder="Enter Keyword..." aria-label="Search"
-                            required>
-                        <button class="btn btn-style" type="submit">Search</button>
-                    </form>
-                </div>
-                <!-- toggle switch for light and dark theme -->
-                <div class="cont-ser-position">
-                    <nav class="navigation">
-                        <div class="theme-switch-wrapper">
-                            <label class="theme-switch" for="checkbox">
-                                <input type="checkbox" id="checkbox">
-                                <div class="mode-container">
-                                    <i class="gg-sun"></i>
-                                    <i class="gg-moon"></i>
-                                </div>
-                            </label>
-                        </div>
-                    </nav>
-                </div>
-                <!-- //toggle switch for light and dark theme -->
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="scroll-progress" aria-hidden="true"></div>
+        <div class="wrap header-inner">
+            <a class="brand" href="#top" aria-label="Baladurage Kavinda, back to top">
+                <img src="assets/images/favicon.png" alt="" width="36" height="39">
+                <span>Kavinda</span>
+            </a>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#recognition">Recognition</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
             </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark theme">
+                    <i class="bx bx-moon" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false"
+                    aria-label="Open menu">
+                    <i class="bx bx-menu" aria-hidden="true"></i>
+                </button>
+            </div>
         </div>
     </header>
-    <!-- //header -->
 
-    <!-- banner section -->
-    <section class="w3l-banner py-5" id="home">
-        <div class="container py-md-5 py-4">
-            <div class="row align-items-center pt-4">
-                <div class="col-md-6 banner-left pe-xl-5">
-                    <h4>Hi, I'm Baladurage Kavinda</h4>
-                    <h3 class="mb-3 mt-1">Software Engineer</h3>
-                    <p class="banner-sub me-md-5">
-                        I'm a highly motivated <span>Full-Stack Developer (Back-End)</span> at Treinetic (Pvt) Ltd
-                    </p>
-                    <div class="d-flex align-items-center buttons-banner mt-sm-5 mt-4">
-                        <a href="https://www.linkedin.com/in/baladurage-kavinda/" class="btn btn-style me-2">Hire Me</a>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                </div>
-            </div>
-        </div>
-        <!-- animations icons -->
-        <div class="icon-effects-w3-1 text-right">
-            <img src="assets/images/icon2.png" alt="" class="img-fluid">
-        </div>
-        <div class="icon-effects-w3-2 text-right">
-            <img src="assets/images/icon3.png" alt="" class="img-fluid">
-        </div>
-        <div class="icon-effects-w3-3 text-right">
-            <img src="assets/images/icon1.png" alt="" class="img-fluid">
-        </div>
-        <div class="icon-effects-w3-4 text-right">
-            <img src="assets/images/icon6.png" alt="" class="img-fluid">
-        </div>
-        <!-- //animations icons -->
-    </section>
-    <!-- //banner section -->
+    <main id="main">
 
-
-
-    <!-- ======= About Section ======= -->
-    <section class="w3l-aboutblock1 pt-lg-5 pt-2 pb-5" id="about">
-        <div class="container py-md-5 py-4">
-            <div class="row align-items-center">
-                <div class="col-lg-4">
-                    <div class="position-relative">
-                        <img src="assets/images/about.png" alt="" class="radius-image img-fluid">
-                    </div>
-                </div>
-                <div class="col-lg-8 ps-lg-5 mt-lg-0 mt-5">
-                    <h5 class="title-small mb-1">My Intro</h5>
-                    <h3 class="title-style">About Me</h3>
-                    <p class="mt-3" style="text-align: justify;">
-                        Highly motivated Full-Stack Developer with strong expertise in back-end development, Artificial
-                        Intelligence, and DevOps. Proven ability to take ownership of projects, contribute to research
-                        and development initiatives, and rapidly adapt to new technologies. A solution-oriented team
-                        player with leadership experience, consistently delivering high-quality results within
-                        deadlines.
-                    </p>
-                    <div class="my-info mt-md-5 mt-4">
-                        <ul class="single-info">
-                            <li class="name-style">Name</li>
-                            <li>:</li>
-                            <li>
-                                <p>Baladurage Kavinda</p>
-                            </li>
-                        </ul>
-                        <ul class="single-info">
-                            <li class="name-style">Age</li>
-                            <li>:</li>
-                            <li>
-                                <p>26 Years</p>
-                            </li>
-                        </ul>
-                        <ul class="single-info">
-                            <li class="name-style">From</li>
-                            <li>:</li>
-                            <li>
-                                <p>Matara, Sri Lanka</p>
-                            </li>
-                        </ul>
-                        <ul class="single-info">
-                            <li class="name-style">Email</li>
-                            <li>:</li>
-                            <li>
-                                <p><a href="mailto:dilshankavinda371@gmail.com">dilshankavinda371@gmail.com</a></p>
-                            </li>
-                        </ul>
-                    </div>
-                    <a href="assets/resume/CV_Kavinda.pdf" target="_blank" class="btn btn-style mt-5">Download CV</a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- //about section -->
-
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume w3l-timeline-1 py-5">
-        <div class="container">
-
-            <div class="title-heading-w3 text-center mb-sm-5 mb-4">
-                <h5 class="title-small">Resume</h5>
-                <h3 class="title-style">CHECK MY RESUME</h3>
-            </div>
-
-            <div class="row">
-                <div class="col-lg-6">
-                    <h5 class="sub-title-timeline"><i class="fas fa-briefcase"></i> EXPERIENCE</h5>
-                    <div class="resume-item">
-                        <h4>Full-Stack Developer (Back-End)</h4>
-                        <h5>June 2024 - Present</h5>
-                        <p><em>Treinetic (Pvt) Ltd</em></p>
-                        <ul>
-                            <li>Developed back-end services using Spring Boot, Flask, and Django.</li>
-                            <li>Designed and implemented RESTful APIs, integrated third-party APIs, and optimized
-                                database queries for performance.</li>
-                            <li>Worked on database management using MySQL and MongoDB, implementing indexing and
-                                efficient query strategies.</li>
-                            <li>Developed and maintained microservices-based architectures, ensuring scalability,
-                                modularity, and efficient service communication.</li>
-                            <li>Designed system architecture for complex applications by creating ER diagrams, class
-                                diagrams, use case diagrams, activity diagrams, architecture diagrams, and sequence
-                                diagrams.</li>
-                            <li>Integrated automated email notifications and user alerts using SMTP and AWS SES.</li>
-                            <li>Configured and managed AWS S3 for cloud storage, handling secure file uploads and
-                                access control.</li>
-                            <li>Implemented authentication mechanisms, including JWT-based authentication and
-                                role-based access control.</li>
-                            <li>Worked on message queuing systems (Celery) to handle asynchronous operations.</li>
-                            <li>Contributed to testing and quality assurance, using tools like Postman for API testing
-                                and JUnit for unit testing.</li>
-                            <li>Developed software solutions for enterprise clients, improving workflow efficiency and
-                                security measures.</li>
-                            <li>Participated in Agile development methodologies, attending daily stand-up meetings,
-                                sprint planning, and code reviews.</li>
-                        </ul>
-                        <p class="mt-2" style="font-size: 0.9em; line-height: 1.5;"><strong>Technologies:</strong>
-                            Spring Boot, Flask, Django, React, Python, SMTP, Celery, OpenAI API, AWS S3 Bucket, MongoDB,
-                            MySQL, GitHub, Microservices</p>
-                    </div>
-                    <div class="resume-item">
-                        <h4>BACHELOR OF INFORMATION AND COMMUNICATION TECHNOLOGY - HONOURS</h4>
-                        <h5>2020 - 2025</h5>
-                        <p><em>Faculty of Technology, University of Ruhuna, Sri Lanka</em></p>
-                        <ul>
-                            <li>GPA - 3.89 out of 4.0</li>
-                            <li>Gold Medal for obtaining the highest GPA in the department.</li>
-                            <li>Dean’s List for best overall performance in the faculty - 2022/2023.</li>
-                            <li>Member of Delegate Team - Indian Institute of Technology, Madras Visit (Apr 2024).
-                            </li>
-                            <li>Mentor - ICTSC Ruhuna, University Student Mentoring Program.</li>
-                            <li>President - Cultural Circle (2022).</li>
-                        </ul>
-                    </div>
-                    <div class="resume-item">
-                        <h4>G C E ADVANCED LEVEL EXAMINATION</h4>
-                        <h5>2018</h5>
-                        <p><em>Mahinda Rajapaksha College Matara</em></p>
-                    </div>
-                    <div class="resume-item">
-                        <h4>G C E ORDINARY LEVEL EXAMINATION</h4>
-                        <h5>2015</h5>
-                        <p><em>Thalalla North Darmavijaya M.V</em></p>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h5 class="sub-title-timeline"><i class="fas fa-book"></i> PUBLICATIONS</h5>
-                    <div class="resume-item">
-                        <h4>Road Double Line Violation Detection Using Deep Learning</h4>
-                        <h5>2024</h5>
-                        <p><em>Published in RICIT 2024 Conference Proceedings</em></p>
-                        <ul>
-                            <li>Developed a YOLOv8 and OpenCV-based solution for real-time road rule violation
-                                detection.</li>
-                            <li>Achieved 90.2% precision and 87.0% recall on a dataset of 2,500+ annotated vehicle
-                                images.</li>
-                            <li>Implemented lane marking analysis and violation severity assessment algorithms.</li>
-                        </ul>
-                    </div>
-
-                    <h5 class="sub-title-timeline mt-4"><i class="fas fa-certificate"></i> CERTIFICATE COURSES</h5>
-                    <div class="resume-item">
-                        <h4>Google Hash Code Participation</h4>
-                        <h5>Sep 2022</h5>
-                        <p><em>Google</em></p>
-                    </div>
-                    <div class="resume-item">
-                        <h4>AI/ML Engineer</h4>
-                        <h5>SLIIT</h5>
-                        <i class="bx bx-link"></i><a href="https://code.sliit.org/certificates/esnoqsbo5t"
-                            class="credential" target="_blank"> See credential</a>
-                    </div>
-                    <div class="resume-item">
-                        <h4>AWS Educate Introduction to Cloud</h4>
-                        <h5>AWS Educate</h5>
-                        <p><em>Amazon Web Services Training and Certification</em></p>
-                        <i class="bx bx-link"></i><a
-                            href="https://www.credly.com/badges/2bc43c3f-d3ac-4edd-ae8e-3fe621d08c7b/linked_in_profile"
-                            class="credential" target="_blank"> See credential</a>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Introduction to Cybersecurity</h4>
-                        <h5>CISCO</h5>
-                        <p><em>Cisco Network Academy</em></p>
-                        <i class="bx bx-link"></i><a
-                            href="https://www.credly.com/badges/73a40700-4ef0-4f71-ac4a-2360b4ee6f7e/public_url"
-                            class="credential" target="_blank"> See credential</a>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Introduction to Generative AI</h4>
-                        <h5>Google</h5>
-                        <p><em>Google Cloud Skills Boost</em></p>
-                        <i class="bx bx-link"></i><a
-                            href="https://www.cloudskillsboost.google/public_profiles/4e393369-33fd-4fd8-9e3f-ce4617f7e3b6/badges/6317468?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share"
-                            class="credential" target="_blank"> See credential</a>
-                    </div>
-                    <div class="resume-item">
-                        <h4>JavaScript Essentials</h4>
-                        <h5>CISCO</h5>
-                        <p><em>Cisco Network Academy</em></p>
-                        <i class="bx bx-link"></i><a
-                            href="https://www.credly.com/badges/5cbe9bb5-a0c4-4ac7-85c4-3682344396b7/linked_in_profile"
-                            class="credential" target="_blank"> See credential</a>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Oracle SQL Explorer</h4>
-                        <h5>Oracle</h5>
-                        <p><em>Oracle University</em></p>
-                        <i class="bx bx-link"></i><a href="https://mylearn.oracle.com/ou/profile-dashboard/Achievements"
-                            class="credential" target="_blank"> See credential</a>
-                    </div>
-                    <div class="resume-item">
-                        <h4>Microsoft AI Challenge</h4>
-                        <h5>Microsoft</h5>
-                        <p><em>Microsoft</em></p>
-                        <i class="bx bx-link"></i><a
-                            href="https://drive.google.com/file/d/1M-sVVTNoANbO9E3PZzxbwLg7tLKp1_Xy/view"
-                            class="credential" target="_blank"> See credential</a>
-                    </div>
-                </div>
-            </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Achievements Section ======= -->
-    <section id="achievements" class="achievements w3l-aboutblock1 py-5">
-        <div class="container py-md-5 py-4">
-            <div class="title-heading-w3 text-center mb-sm-5 mb-4">
-                <h5 class="title-small mb-1">Achievements</h5>
-                <h3 class="title-style">Milestones & Recognitions</h3>
-            </div>
-            <div class="row pt-lg-4">
-                <!-- Achievement 1: Degree & Gold Medal -->
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-                    <div class="achievement-card">
-                        <div class="achievement-img-container">
-                            <img src="assets/images/achievements/gold-medal.jpg" alt="Gold Medal"
-                                class="img-fluid achievement-img">
-                            <div class="achievement-icon icon-gold">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                        </div>
-                        <h4>Gold Medalist (BICT)</h4>
-                        <p class="institution">University of Ruhuna</p>
-                        <p class="description">Awarded the prestigious Gold Medal for obtaining the highest GPA
-                            (3.89/4.0) in the Department of Information and Communication Technology.</p>
-                    </div>
-                </div>
-
-                <!-- Achievement 2: Dean's List -->
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-                    <div class="achievement-card">
-                        <div class="achievement-img-container">
-                            <img src="assets/images/achievements/deans-list.jpg" alt="Dean's List"
-                                class="img-fluid achievement-img">
-                            <div class="achievement-icon icon-silver">
-                                <i class="fas fa-award"></i>
-                            </div>
-                        </div>
-                        <h4>Dean's List</h4>
-                        <p class="institution">Faculty of Technology</p>
-                        <p class="description">Placed on the Dean's List for best overall academic performance in the
-                            faculty for consecutive semesters (2022/2023).</p>
-                    </div>
-                </div>
-
-                <!-- Achievement 3: IIT Madras Delegate -->
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-                    <div class="achievement-card">
-                        <div class="achievement-img-container">
-                            <img src="assets/images/achievements/iit-madras.jpg" alt="IIT Madras Visit"
-                                class="img-fluid achievement-img">
-                            <div class="achievement-icon icon-bronze">
-                                <i class="fas fa-plane"></i>
-                            </div>
-                        </div>
-                        <h4>IIT Madras Delegate</h4>
-                        <p class="institution">University of Ruhuna</p>
-                        <p class="description">Selected as a member of the official delegate team representing the
-                            University of Ruhuna during a visit to the Indian Institute of Technology - Madras in April
-                            2024.</p>
-                    </div>
-                </div>
-
-                <!-- Achievement 4: GitHub Foundations -->
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-                    <div class="achievement-card">
-                        <div class="achievement-icon icon-blue">
-                            <i class="fab fa-github"></i>
-                        </div>
-                        <h4>GitHub Certified</h4>
-                        <p class="institution">GitHub Foundations</p>
-                        <p class="description">Earned the GitHub Foundations Certification, validating core skills in
-                            Git version control, collaboration, and repository management.</p>
-                    </div>
-                </div>
-
-                <!-- Achievement 5: Postman Student Expert -->
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-                    <div class="achievement-card">
-                        <div class="achievement-icon icon-orange">
-                            <i class="fas fa-rocket"></i>
-                        </div>
-                        <h4>Postman Student Expert</h4>
-                        <p class="institution">Postman Academy</p>
-                        <p class="description">Certified in API testing, workspace orchestration, mock servers,
-                            documentation creation, and fundamental integration concepts.</p>
-                    </div>
-                </div>
-
-                <!-- Achievement 6: HackerRank Badges -->
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-                    <div class="achievement-card">
-                        <div class="achievement-icon icon-green">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h4>Problem-Solving Badges</h4>
-                        <p class="institution">HackerRank Platform</p>
-                        <p class="description">Achieved Silver Badges in Java and Problem-Solving, and participated in
-                            Google Hash Code (Sep 2022).</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- //Achievements Section -->
-
-
-
-    <!-- skills section -->
-    <section class="w3l-progress py-5" id="progress">
-        <div class="container py-md-5 py-4">
-            <div class="title-heading-w3 text-center mb-sm-5 mb-4">
-                <h5 class="title-small mb-1">My Skills</h5>
-                <h3 class="title-style">My Expertise Area</h3>
-            </div>
-            <div class="row py-lg-4">
-                <div class="col-lg-6 pe-lg-5">
-                    <div class="progress-info info1">
-                        <h6 class="progress-tittle" style="width: 95%">Java & Spring Boot <span class="">95%</span></h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-1" role="progressbar"
-                                style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-info info2">
-                        <h6 class="progress-tittle" style="width: 90%">Back-End Dev (Node.js/Flask/Django) <span
-                                class="">90%</span>
-                        </h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-2" role="progressbar"
-                                style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-info info3">
-                        <h6 class="progress-tittle" style="width: 85%">Front-End Dev (React/JS/TS/Tailwind) <span
-                                class="">85%</span></h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-3" role="progressbar"
-                                style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-info info4 mb-0">
-                        <h6 class="progress-tittle" style="width: 90%;">Database Management (SQL/NoSQL)
-                            <span class="">90%</span>
-                        </h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-4" role="progressbar"
-                                style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 ps-lg-5 mt-lg-0 mt-5">
-                    <div class="progress-info info1">
-                        <h6 class="progress-tittle" style="width: 95%">API Development & Microservices <span
-                                class="">95%</span></h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-4" role="progressbar"
-                                style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-info info2">
-                        <h6 class="progress-tittle" style="width: 80%">Cloud Storage & DevOps (AWS S3/Docker) <span
-                                class="">80%</span>
-                        </h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-1" role="progressbar"
-                                style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-info info3">
-                        <h6 class="progress-tittle" style="width: 90%">System Architecture & UML Diagrams <span
-                                class="">90%</span></h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-2" role="progressbar"
-                                style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-info info4 mb-0">
-                        <h6 class="progress-tittle" style="width: 95%">Agile & Soft Skills (Teamwork/Leadership) <span
-                                class="">95%</span></h6>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped gradient-4" role="progressbar"
-                                style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- //skills section -->
-
-    <!-- ======= Services Section ======= -->
-    <section id="services" class="services w3l-aboutblock1 pt-lg-5 pt-2 pb-5">
-        <div class="container">
-
-            <div class="title-heading-w3 text-center mb-sm-5 mb-4">
-                <h5 class="title-small">SERVICES</h5>
-                <h3 class="title-style">What I Do</h3>
-            </div>
-
-            <div class="row">
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
-                    <div class="icon-box">
-                        <div class="icon"><i class="bx bx-code-alt"></i></div>
-                        <h4><a href="">Back End Development</a></h4>
-                        <p>Java, Spring Boot, Node.js, Express JS, Python (Flask), PHP, C</p>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
-                    <div class="icon-box">
-                        <div class="icon"><i class="bx bx-desktop"></i></div>
-                        <h4><a href="">Front End Development</a></h4>
-                        <p>React.js, HTML 5, CSS 3, JavaScript, Bootstrap, TypeScript, Tailwind CSS</p>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
-                    <div class="icon-box">
-                        <div class="icon"><i class="bx bxs-data"></i></div>
-                        <h4><a href="">Database Systems</a></h4>
-                        <p>MySQL, MongoDB, Firebase, PL/SQL</p>
-                    </div>
-                </div>
-            </div>
-            <br>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
-                    <div class="icon-box">
-                        <div class="icon"><i class="bx bx-wrench"></i></div>
-                        <h4><a href="">Tools & DevOps</a></h4>
-                        <p>Postman, GitHub, Docker, Android Studio, IntelliJ IDEA, Figma, Oracle APEX, ClickUp</p>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
-                    <div class="icon-box">
-                        <div class="icon"><i class="bx bx-git-branch"></i></div>
-                        <h4><a href="">API & Architecture</a></h4>
-                        <p>API development, Hibernate, UML Diagrams, Agile Methodologies, Perl/Shell Programming</p>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
-                    <div class="icon-box">
-                        <div class="icon"><i class="bx bx-user-voice"></i></div>
-                        <h4><a href="">Soft Skills</a></h4>
-                        <p>Teamwork, Fast Learning, Leadership, Effective Communication, Delivering Results on Time</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- End Services Section -->
-
-    <!-- projects section -->
-    <section class="w3l-gallery pb-5" id="gallery">
-        <div class="container py-md-5 py-4">
-            <div class="title-heading-w3 text-center mb-sm-5 mb-4">
-                <h5 class="title-small mb-1">Portfolio</h5>
-                <h3 class="title-style">Some of My Recent Projects</h3>
-            </div>
-            <div class="row">
-                <!-- Project 1: SEC Workflow Management System -->
-                <div class="col-lg-4 col-md-6 item mb-4">
-                    <div data-lightbox="example-set" data-title="SEC Workflow Management System" class="zoom d-block">
-                        <img class="card-img-bottom d-block" src="assets/images/portfolio/Project1.png"
-                            alt="SEC Workflow Management System">
-                        <span class="overlay__hover"></span>
-                        <span class="hover-content">
-                            <span class="title">SEC Workflow Management</span>
-                            <span class="content">Spring Boot, SMTP, MongoDB, AWS</span>
-                            <div class="portfolio-links"><a href="https://dev.sl.sec.corewatch.io" target="_blank"
-                                    title="Live Link">
-                                    <p class="content">Live Link</p><i class="bx bx-link"></i>
-                                </a></div>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Project 2: TIMO Time Tracker -->
-                <div class="col-lg-4 col-md-6 item mb-4">
-                    <div data-lightbox="example-set" data-title="TIMO Time Tracker" class="zoom d-block">
-                        <img class="card-img-bottom d-block" src="assets/images/portfolio/Project3.png"
-                            alt="TIMO Time Tracker">
-                        <span class="overlay__hover"></span>
-                        <span class="hover-content">
-                            <span class="title">TIMO Time Tracker</span>
-                            <span class="content">Java, Spring Boot, JWT, React, MySQL</span>
-                            <div class="portfolio-links"><a href="https://timo.tools-treinetic.xyz/" target="_blank"
-                                    title="Live Link">
-                                    <p class="content">Live Link</p><i class="bx bx-link"></i>
-                                </a></div>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Project 3: Oneiro Mobile Application -->
-                <div class="col-lg-4 col-md-6 item mb-4">
-                    <div data-lightbox="example-set" data-title="Oneiro Mobile Application" class="zoom d-block">
-                        <img class="card-img-bottom d-block" src="assets/images/portfolio/Project2.png"
-                            alt="Oneiro Mobile Application">
-                        <span class="overlay__hover"></span>
-                        <span class="hover-content">
-                            <span class="title">Oneiro Mobile Application</span>
-                            <span class="content">Spring Boot, Flask, MySQL, OpenAI, S3</span>
-                            <div class="portfolio-links"><a href="https://github.com/BK-KAVIYA" target="_blank"
-                                    title="GitHub">
-                                    <p class="content">GitHub Link</p><i class="bx bx-link"></i>
-                                </a></div>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Project 4: NiceJOB MERN Job Portal -->
-                <div class="col-lg-4 col-md-6 item mb-4">
-                    <div data-lightbox="example-set" data-title="NiceJOB MERN Stack Job Portal" class="zoom d-block">
-                        <img class="card-img-bottom d-block" src="assets/images/portfolio/portfolio-5.png"
-                            alt="NiceJOB MERN Stack Job Portal">
-                        <span class="overlay__hover"></span>
-                        <span class="hover-content">
-                            <span class="title">NiceJOB - Job Portal</span>
-                            <span class="content">MongoDB, Express, React, Node, Tailwind</span>
-                            <div class="portfolio-links"><a href="https://github.com/BK-KAVIYA" target="_blank"
-                                    title="GitHub">
-                                    <p class="content">GitHub Link</p><i class="bx bx-link"></i>
-                                </a></div>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Project 5: SouthernLanka Car Rental -->
-                <div class="col-lg-4 col-md-6 item mb-4">
-                    <div data-lightbox="example-set" data-title="SouthernLanka Car Rental System" class="zoom d-block">
-                        <img class="card-img-bottom d-block" src="assets/images/portfolio/portfolio-1.png"
-                            alt="SouthernLanka Car Rental System">
-                        <span class="overlay__hover"></span>
-                        <span class="hover-content">
-                            <span class="title">SouthernLanka Car Rental</span>
-                            <span class="content">Java, Spring Boot, Web APIs, HTML, CSS</span>
-                            <div class="portfolio-links"><a
-                                    href="https://github.com/BK-KAVIYA/Rent-Car-Mobile-Application.git" target="_blank"
-                                    title="GitHub">
-                                    <p class="content">GitHub Link</p><i class="bx bx-link"></i>
-                                </a></div>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Project 6: Full-Stack Blog Application -->
-                <div class="col-lg-4 col-md-6 item mb-4">
-                    <div data-lightbox="example-set" data-title="Full-Stack Blog Application" class="zoom d-block">
-                        <img class="card-img-bottom d-block" src="assets/images/portfolio/blog .png"
-                            alt="Full-Stack Blog Application">
-                        <span class="overlay__hover"></span>
-                        <span class="hover-content">
-                            <span class="title">Full-Stack Blog App</span>
-                            <span class="content">Node.js, React, Express, JWT, MySQL</span>
-                            <div class="portfolio-links"><a
-                                    href="https://github.com/BK-KAVIYA/Full-Stack-Blog-App--React-Node.js-MySQL.git"
-                                    target="_blank" title="GitHub">
-                                    <p class="content">GitHub Link</p><i class="bx bx-link"></i>
-                                </a></div>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Project 7: MERN Stack Real-Time Chat Application -->
-                <div class="col-lg-4 col-md-6 item mx-auto mb-4">
-                    <div data-lightbox="example-set" data-title="MERN Stack Real-Time Chat Application"
-                        class="zoom d-block">
-                        <img class="card-img-bottom d-block" src="assets/images/portfolio/mernstack.png"
-                            alt="MERN Stack Real-Time Chat Application">
-                        <span class="overlay__hover"></span>
-                        <span class="hover-content">
-                            <span class="title">Real-Time Chat App</span>
-                            <span class="content">MongoDB, Express, React, Node, Socket.IO</span>
-                            <div class="portfolio-links"><a href="https://github.com/BK-KAVIYA" target="_blank"
-                                    title="GitHub">
-                                    <p class="content">GitHub Link</p><i class="bx bx-link"></i>
-                                </a></div>
-                        </span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- //projects section -->
-
-    <!-- home service section -->
-    <section class="w3l-servicesblock1 py-5" id="services">
-        <div class="container py-md-5 py-4">
-            <div class="title-heading-w3 text-center mb-sm-5 mb-4">
-                <h5 class="title-small mb-1">What i do?</h5>
-                <h3 class="title-style">How I can help your next project</h3>
-            </div>
-            <div class="w3-services-grids py-lg-4">
-                <div class="fea-gd-vv row">
-                    <div class="col-lg-3 col-md-6">
-                        <div class="feature-gd icon-yellow">
-                            <div class="icon">
-                                <i class="fas fa-laptop"></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">Web design<br> and development </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mt-md-0 mt-4">
-                        <div class="feature-gd icon-vilot">
-                            <div class="icon">
-                                <i class="fas fa-mobile-alt"></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">Mobile app<br> development</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mt-lg-0 mt-md-5 mt-4">
-                        <div class="feature-gd icon-blue">
-                            <div class="icon">
-                                <i class='bx bxs-data'></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">Database<br> Managment</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mt-lg-0 mt-md-5 mt-4">
-                        <div class="feature-gd icon-red">
-                            <div class="icon">
-                                <i class='bx bxl-java'></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">JAVA<br> development</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mt-md-5 mt-4">
-                        <div class="feature-gd icon-light-green">
-                            <div class="icon">
-                                <i class='bx bxl-php'></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">php Web<br> Development </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mt-md-5 mt-4">
-                        <div class="feature-gd icon-light-blue">
-                            <div class="icon">
-                                <i class="fas fa-code"></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">JQuery<br> programming</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mt-md-5 mt-4">
-                        <div class="feature-gd icon-dark-green">
-                            <div class="icon">
-                                <i class='bx bxl-react'></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">React<br> development</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6 mt-md-5 mt-4">
-                        <div class="feature-gd icon-pink">
-                            <div class="icon">
-                                <i class="fas fa-code-branch"></i>
-                            </div>
-                            <div class="icon-info">
-                                <a href="#url">.net program<br> development</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="text-center mt-5">
-                <a href="https://www.linkedin.com/in/baladurage-kavinda/" class="btn btn-style">Learn More</a>
-            </div>
-        </div>
-    </section>
-    <!-- //home service section -->
-
-    <!-- testimonials section -->
-    <!-- <section class="w3l-testimonials py-5" id="testimonials">
-        <div class="container py-md-5 py-4">
-            <div class="row">
-                <div class="col-md-10 mx-auto">
-                    <div class="owl-two owl-carousel owl-theme">
-                        <div class="item">
-                            <div class="slider-info mt-lg-4 mt-3">
-                                <div class="message">
-                                    <img src="assets/images/quote.png" alt="" class="img-fluid mb-2" />
-                                    <p><q>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea sit id
-                                            accusantium
-                                            officia quod quasi necessitatibus perspiciatis Harum error provident
-                                            quibusdam tenetur.</q></p>
-                                    <div class="name mt-4 mb-4">
-                                        <h4>Phillip Hunt</h4>
-                                        <p>Subtitle goes here</p>
-                                    </div>
-                                </div>
-                                <div class="img-circle">
-                                    <img src="assets/images/c1.jpg" class="img-fluid radius-image" alt="client">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <div class="slider-info mt-lg-4 mt-3">
-                                <div class="message">
-                                    <img src="assets/images/quote.png" alt="" class="img-fluid mb-2" />
-                                    <p><q>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea sit id
-                                            accusantium
-                                            officia quod quasi necessitatibus perspiciatis Harum error provident
-                                            quibusdam tenetur.</q></p>
-                                    <div class="name mt-4 mb-4">
-                                        <h4>Sara Grant</h4>
-                                        <p>Subtitle goes here</p>
-                                    </div>
-                                </div>
-                                <div class="img-circle">
-                                    <img src="assets/images/c2.jpg" class="img-fluid radius-image" alt="client">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <div class="slider-info mt-lg-4 mt-3">
-                                <div class="message">
-                                    <img src="assets/images/quote.png" alt="" class="img-fluid mb-2" />
-                                    <p><q>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea sit id
-                                            accusantium
-                                            officia quod quasi necessitatibus perspiciatis Harum error provident
-                                            quibusdam tenetur.</q></p>
-                                    <div class="name mt-4 mb-4">
-                                        <h4>Luke Jacobs</h4>
-                                        <p>Subtitle goes here</p>
-                                    </div>
-                                </div>
-                                <div class="img-circle">
-                                    <img src="assets/images/c3.jpg" class="img-fluid radius-image" alt="client">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <div class="slider-info mt-lg-4 mt-3">
-                                <div class="message">
-                                    <img src="assets/images/quote.png" alt="" class="img-fluid mb-2" />
-                                    <p><q>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea sit id
-                                            accusantium
-                                            officia quod quasi necessitatibus perspiciatis Harum error provident
-                                            quibusdam tenetur.</q></p>
-                                    <div class="name mt-4 mb-4">
-                                        <h4>Claire Olson</h4>
-                                        <p>Subtitle goes here</p>
-                                    </div>
-                                </div>
-                                <div class="img-circle">
-                                    <img src="assets/images/c4.jpg" class="img-fluid radius-image" alt="client">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <!-- //testimonials section -->
-
-    <section class="w3l-contact py-5" id="contact">
-        <div class="container py-lg-5 py-4">
-            <div class="title-heading-w3 text-center mb-sm-5 mb-4">
-                <h5 class="title-small">Get In Touch</h5>
-                <h3 class="title-style">Contact Me</h3>
-            </div>
-            <div class="row contact-block">
-                <div class="col-md-6 contact-left pe-lg-5">
-                    <h3 class="mb-sm-4 mb-3">Contact Info</h3>
-                    <p class="cont-para mb-sm-5 mb-4">I enjoy discussing new projects and design challenges. Please
-                        share as
-                        much info, as possible so
-                        we can get the most out of our first catch-up.</p>
-                    <div class="cont-details">
-                        <p><i class="fas fa-map-marker-alt"></i>Matara, Sri Lanka, 81000</p>
-                        <p><i class="fas fa-phone-alt"></i><a href="tel:+94788311883">+94 78 831 1883</a></p>
-                        <p><i class="fas fa-envelope-open-text"></i><a href="mailto:dilshankavinda371@gmail.com"
-                                class="mail">dilshankavinda371@gmail.com</a></p>
-                    </div>
-                    <h4 class="mb-3 mt-5">Follow Me</h4>
-                    <ul class="social-icons-contact">
-                        <li>
-                            <a href="https://twitter.com/BK_KAVIYA">
-                                <i class="fab fa-twitter"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.facebook.com/profile.php?id=100016232133045">
-                                <i class="fab fa-facebook-f"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/baladurage-kavinda">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/BK-KAVIYA">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://instagram.com/bk__kaviya?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class=" col-md-6 contact-right mt-md-0 mt-5 ps-lg-0">
-                    <form action="https://formspree.io/f/mjvnleqr" method="post" class="signin-form">
-                        <div class="form-group">
-                            <input type="text" name="Name" id="w3lName" placeholder="Your Name*" class="contact-input"
-                                required />
-                            <input type="email" name="Sender" id="w3lSender" placeholder="Your Email*"
-                                class="contact-input" required />
-                            <input type="text" name="Subect" id="w3lSubect" placeholder="Subject*" class="contact-input"
-                                required />
-                            <input type="text" name="Website" id="w3lWebsite" placeholder="Website URL*"
-                                class="contact-input" required />
-                        </div>
-                        <div class="form-input">
-                            <textarea name="Message" id="w3lMessage" placeholder="Type your message here*"
-                                required=""></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-style">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- footer -->
-    <footer class="footer-w3ls text-center py-5">
-        <div class="container pt-4">
-            <div class="mx-auto" style="max-width:600px;">
-                <a href="index.html" class="py-1">
-                    <image src="assets/images/favicon.png" alt="Baladurage Kavinda" style="width: 80px; height: 80px;">
-                </a>
-                <p class="mt-4 text-white">I'm always looking for new and exciting projects to work on. Let's connect!
+        <!-- Hero -->
+        <section class="hero wrap" aria-labelledby="hero-title">
+            <div class="hero-text">
+                <h1 id="hero-title" class="hero-name">
+                    <span class="line"><span class="line-in">Baladurage</span></span>
+                    <span class="line line-accent"><span class="line-in">Kavinda</span></span>
+                </h1>
+                <p class="hero-lead">
+                    Software engineer who builds the back end: Spring Boot and Python services, clean REST APIs,
+                    and the cloud plumbing that keeps them running.
                 </p>
-                <div class="social-icons-main mt-4 pb-3">
-                    <ul class="social-icons3">
-                        <li>
-                            <a href="https://twitter.com/BK_KAVIYA">
-                                <i class="fab fa-twitter"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.facebook.com/profile.php?id=100016232133045">
-                                <i class="fab fa-facebook-f"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/baladurage-kavinda">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/BK-KAVIYA">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://instagram.com/bk__kaviya?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                        </li>
-                    </ul>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#contact">Get in touch</a>
+                    <a class="btn btn-ghost" href="assets/resume/CV_Kavinda.pdf" target="_blank" rel="noopener">
+                        <i class="bx bx-download" aria-hidden="true"></i> Download CV
+                    </a>
                 </div>
             </div>
-            <!-- copyright -->
-            <p class="copy-right-w3 text-white mt-5 pt-4">© 2026 Copyright. All rights reserved | Design by
-                <a href="http://Kavinda.me" target="_blank"> Kavinda.</a>
-            </p>
+
+            <figure class="hero-portrait">
+                <div class="hero-glow" aria-hidden="true"></div>
+                <ul class="tech-chips" aria-hidden="true">
+                    <li style="--x: -9%; --y: 9%; --in: .9s; --bob: -1s; --depth: 1.4"><i class="bx bxl-spring-boot"></i>Spring Boot</li>
+                    <li style="--x: 74%; --y: 4%; --in: 1.05s; --bob: -3s; --depth: .9"><i class="bx bxl-docker"></i>Docker</li>
+                    <li style="--x: 86%; --y: 30%; --in: 1.2s; --bob: -2s; --depth: 1.2"><i class="bx bxl-aws"></i>AWS</li>
+                    <li style="--x: -14%; --y: 33%; --in: 1.35s; --bob: -4s; --depth: .8"><i class="bx bxl-mongodb"></i>MongoDB</li>
+                    <li style="--x: 84%; --y: 55%; --in: 1.5s; --bob: -5s; --depth: 1.1"><i class="bx bxl-python"></i>Python</li>
+                    <li style="--x: -4%; --y: 56%; --in: 1.65s; --bob: -2.5s; --depth: 1.3"><i class="bx bxl-java"></i>Java</li>
+                </ul>
+                <div class="portrait-frame">
+                    <img src="assets/images/portrait.webp" width="1000" height="1250"
+                        alt="Portrait of Baladurage Kavinda in a dark suit" fetchpriority="high">
+                </div>
+
+                <div class="api-card" aria-label="Profile summary written as an API response">
+                    <div class="api-request">
+                        <span class="api-method">GET</span>
+                        <span class="api-path">/api/v1/engineers/kavinda</span>
+                    </div>
+                    <div class="api-status"><span class="api-dot" aria-hidden="true"></span><span class="api-pending" aria-hidden="true">Waiting for response</span><span class="api-ok">200 OK</span><span class="api-time" aria-hidden="true">142 ms</span></div>
+<pre class="api-body"><code><span class="l">{</span>
+<span class="l">  <b>"role"</b>: <i>"Full-Stack Developer (Back-End)"</i>,</span>
+<span class="l">  <b>"company"</b>: <i>"Treinetic"</i>,</span>
+<span class="l">  <b>"building"</b>: [<i>"FlowPilot"</i>, <i>"Loglu"</i>],</span>
+<span class="l">  <b>"stack"</b>: [<i>"Spring Boot"</i>, <i>"Flask"</i>, <i>"Django"</i>],</span>
+<span class="l">  <b>"cloud"</b>: [<i>"AWS S3"</i>, <i>"AWS SES"</i>, <i>"Docker"</i>],</span>
+<span class="l">  <b>"gpa"</b>: <u>3.89</u>,</span>
+<span class="l">  <b>"based"</b>: <i>"Matara, LK"</i></span>
+<span class="l">}<span class="caret" aria-hidden="true"></span></span></code></pre>
+                </div>
+            </figure>
+        </section>
+
+        <!-- Quick facts -->
+        <section class="facts wrap" aria-label="At a glance">
+            <dl>
+                <div>
+                    <dt>Now</dt>
+                    <dd>Building FlowPilot and managing Loglu at Treinetic</dd>
+                </div>
+                <div>
+                    <dt>Education</dt>
+                    <dd>BICT (Hons), University of Ruhuna, GPA 3.89</dd>
+                </div>
+                <div>
+                    <dt>Research</dt>
+                    <dd>Deep learning for road violation detection, RICIT 2024</dd>
+                </div>
+                <div>
+                    <dt>Based in</dt>
+                    <dd>Matara, Sri Lanka</dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- About -->
+        <section class="section wrap split" id="about" aria-labelledby="about-title">
+            <h2 id="about-title" class="section-title">About</h2>
+            <div class="prose">
+                <p class="lede">
+                    I like the parts of software nobody sees until they break: the data model, the API contract,
+                    the queue that quietly retries at 3 a.m.
+                </p>
+                <p>
+                    At Treinetic I design and build back-end services for enterprise clients, from the first ER
+                    and sequence diagrams to production on AWS. Right now I’m building the back end of FlowPilot,
+                    a workflow platform, and managing Loglu, our time-tracking product, as project manager. Most of my work lives in Spring Boot, Flask and
+                    Django, backed by MySQL or MongoDB, with Celery for the slow jobs and S3 and SES for files and
+                    email.
+                </p>
+                <p>
+                    I graduated top of my department at the University of Ruhuna with a gold medal, and I still
+                    spend time on applied machine learning. My final-year research on detecting road double-line
+                    violations with YOLOv8 was published at RICIT 2024.
+                </p>
+                <p>
+                    Outside Treinetic, I founded and run <a href="https://toolls.io" target="_blank"
+                        rel="noopener">Toolls</a>, a free online tools site for videos, PDFs, images and everyday
+                    developer tasks.
+                </p>
+            </div>
+        </section>
+
+        <!-- Experience & education -->
+        <section class="section wrap split" id="experience" aria-labelledby="exp-title">
+            <h2 id="exp-title" class="section-title">Experience</h2>
+            <ol class="timeline">
+                <li class="tl-item">
+                    <p class="tl-when">Jun 2024 – now</p>
+                    <div class="tl-body">
+                        <h3>Full-Stack Developer (Back-End)</h3>
+                        <p class="tl-where">Treinetic (Pvt) Ltd</p>
+                        <ul class="ticks">
+                            <li>Build the back end of FlowPilot, a multi-organization workflow platform, and work
+                                as project manager for Loglu, a time-tracking product.</li>
+                            <li>Represented Treinetic at Dubai FinTech Summit 2026, presenting Corewatch to FinTech
+                                professionals and industry representatives.</li>
+                            <li>Build back-end services in Spring Boot, Flask and Django, structured as
+                                microservices that scale and deploy independently.</li>
+                            <li>Design REST APIs, integrate third-party services and tune MySQL and MongoDB
+                                queries and indexes for performance.</li>
+                            <li>Model systems before code: ER, class, sequence, activity and architecture diagrams
+                                for complex client applications.</li>
+                            <li>Ship JWT authentication with role-based access, S3 file storage with access
+                                control, and email alerts through SMTP and AWS SES.</li>
+                            <li>Move slow work off the request path with Celery, and cover APIs with Postman and
+                                JUnit tests.</li>
+                            <li>Work in Agile sprints with daily stand-ups, planning and code review.</li>
+                        </ul>
+                        <p class="tl-tech">Spring Boot, Flask, Django, React, Python, Celery, OpenAI API, AWS S3,
+                            MongoDB, MySQL</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <p class="tl-when">2020 – 2025</p>
+                    <div class="tl-body">
+                        <h3>Bachelor of ICT (Honours)</h3>
+                        <p class="tl-where">Faculty of Technology, University of Ruhuna</p>
+                        <ul class="ticks">
+                            <li>GPA 3.89 / 4.0, gold medal for the highest GPA in the department.</li>
+                            <li>Dean’s List, 2022/2023.</li>
+                            <li>University delegate to IIT Madras, April 2024.</li>
+                            <li>President, Cultural Circle (2022). Mentor, ICTSC Ruhuna student mentoring
+                                programme.</li>
+                            <li>Volunteer with the Leo Club of the University of Ruhuna, and educational
+                                volunteer with AIESEC in Sri Lanka.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <p class="tl-when">2015 – 2018</p>
+                    <div class="tl-body">
+                        <h3>School</h3>
+                        <p class="tl-where">G.C.E. A/L, Mahinda Rajapaksha College, Matara (2018)<br>
+                            G.C.E. O/L, Thalalla North Darmavijaya M.V. (2015)</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Projects -->
+        <section class="section wrap" id="projects" aria-labelledby="proj-title">
+            <div class="section-head">
+                <h2 id="proj-title" class="section-title">Projects</h2>
+                <p>What I’m building at Treinetic now, my own product, my latest open-source work, and earlier projects. More on
+                    <a class="link" href="https://github.com/BK-KAVIYA" target="_blank" rel="noopener">GitHub</a>.</p>
+            </div>
+
+            <h3 class="group-title">At Treinetic</h3>
+            <div class="projects-featured">
+                <article class="project project-lg">
+                    <div class="project-media gallery" role="region" aria-roledescription="carousel" aria-label="FlowPilot screens">
+                        <ul class="gallery-track" tabindex="0">
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Workflow designer">
+                                <figure><img src="assets/images/portfolio/flowpilot-1.webp" width="1600" height="1000" loading="lazy" alt="FlowPilot workflow designer: steps from entity submission through officer review, director sign-off and a generated approval certificate">
+                                    <figcaption>Workflow designer</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Dashboard">
+                                <figure><img src="assets/images/portfolio/flowpilot-2.webp" width="1600" height="1000" loading="lazy" alt="FlowPilot dashboard with licence counts, monthly licences chart and upcoming inspections">
+                                    <figcaption>Dashboard</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Form builder">
+                                <figure><img src="assets/images/portfolio/flowpilot-3.webp" width="1600" height="1000" loading="lazy" alt="FlowPilot form builder with field palette, form sections and field settings">
+                                    <figcaption>Form builder</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="4 of 5: PDF layout editor">
+                                <figure><img src="assets/images/portfolio/flowpilot-4.webp" width="1600" height="1000" loading="lazy" alt="FlowPilot PDF layout editor showing a licence certificate preview and block settings">
+                                    <figcaption>PDF layout editor</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Start a submission">
+                                <figure><img src="assets/images/portfolio/flowpilot-5.webp" width="1600" height="1000" loading="lazy" alt="FlowPilot list of workflows a user can start, grouped by category">
+                                    <figcaption>Start a submission</figcaption></figure>
+                            </li>
+                        </ul>
+                        <div class="gallery-bar">
+                            <p class="gallery-caption" aria-live="polite">Workflow designer</p>
+                            <div class="gallery-nav">
+                                <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen"><i class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                                <span class="gallery-count" aria-hidden="true">1 / 5</span>
+                                <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen"><i class="bx bx-chevron-right" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-kind">Back-end developer, current project</p>
+                        <h3>FlowPilot</h3>
+                        <p>A workflow platform where organizations design their own approval processes, then run
+                            them with roles and permissions, teams, schedules and reminders, and generated PDF
+                            documents.</p>
+                    </div>
+                </article>
+
+                <article class="project project-lg">
+                    <div class="project-media gallery" role="region" aria-roledescription="carousel" aria-label="Loglu screens">
+                        <ul class="gallery-track" tabindex="0">
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Log in">
+                                <figure><img src="assets/images/portfolio/loglu-1.webp" width="1600" height="1000" loading="lazy" alt="Loglu login page: Every hour, accounted for">
+                                    <figcaption>Log in</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Time tracker">
+                                <figure><img src="assets/images/portfolio/loglu-2.webp" width="1600" height="1000" loading="lazy" alt="Loglu time tracker with a timer, weekly totals and entries grouped by day">
+                                    <figcaption>Time tracker</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Projects">
+                                <figure><img src="assets/images/portfolio/loglu-3.webp" width="1600" height="1000" loading="lazy" alt="Loglu projects table with client, status, priority and assignees">
+                                    <figcaption>Projects</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Clients">
+                                <figure><img src="assets/images/portfolio/loglu-4.webp" width="1600" height="1000" loading="lazy" alt="Loglu clients list with contact email, project count and status">
+                                    <figcaption>Clients</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Invite people">
+                                <figure><img src="assets/images/portfolio/loglu-5.webp" width="1600" height="1000" loading="lazy" alt="Loglu employees page for inviting people by email and tracking invitations">
+                                    <figcaption>Invite people</figcaption></figure>
+                            </li>
+                        </ul>
+                        <div class="gallery-bar">
+                            <p class="gallery-caption" aria-live="polite">Log in</p>
+                            <div class="gallery-nav">
+                                <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen"><i class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                                <span class="gallery-count" aria-hidden="true">1 / 5</span>
+                                <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen"><i class="bx bx-chevron-right" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-kind">Project manager, current project</p>
+                        <h3>Loglu</h3>
+                        <p>A time-tracking product for teams, covering projects and clients, timers and timesheets,
+                            and invite links for new members, on web and mobile. I write the product and API
+                            requirements and coordinate design and development.</p>
+                    </div>
+                </article>
+
+                <article class="project project-lg project-wide">
+                    <a class="project-media" href="https://corewatch.io/" target="_blank" rel="noopener"
+                        tabindex="-1" aria-hidden="true">
+                        <img src="assets/images/portfolio/Project1.webp" width="1080" height="1080" loading="lazy"
+                            alt="Corewatch regulatory supervision platform shown on laptop screens">
+                    </a>
+                    <div class="project-info">
+                        <p class="project-kind">Back-end developer, Jan 2025 – now</p>
+                        <h3><a href="https://corewatch.io/" target="_blank" rel="noopener">Corewatch</a>
+                        </h3>
+                        <p>A regulatory supervision platform, first built for the Securities and Exchange
+                            Commission, that helps regulators manage licensing, compliance, financial reporting,
+                            inspections and supervision. I develop the entity management, inquiry management and
+                            workflow APIs, including two-factor authentication. We presented it at Dubai FinTech
+                            Summit 2026.</p>
+                        <p class="project-stack">Spring Boot, MongoDB, SMTP, AWS</p>
+                        <a class="project-cta" href="https://corewatch.io/" target="_blank" rel="noopener">Visit site <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="group-title">My product</h3>
+            <div class="projects-featured">
+                <article class="project project-lg project-wide project-wide-gallery">
+                    <div class="project-media gallery" role="region" aria-roledescription="carousel" aria-label="Toolls screens">
+                        <ul class="gallery-track" tabindex="0">
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Home">
+                                <figure><img src="assets/images/portfolio/toolls-1.webp" width="1600" height="1000" loading="lazy" alt="Toolls home page: paste a link from Facebook, TikTok or Instagram to download a video">
+                                    <figcaption>Home</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 of 5: All tools">
+                                <figure><img src="assets/images/portfolio/toolls-2.webp" width="1600" height="1000" loading="lazy" alt="Toolls tool directory with categories for media, image, PDF, developer, text and utility tools">
+                                    <figcaption>All tools</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="3 of 5: QR code generator">
+                                <figure><img src="assets/images/portfolio/toolls-3.webp" width="1600" height="1000" loading="lazy" alt="Toolls QR code generator with a generated code for a website link and PNG or SVG download">
+                                    <figcaption>QR code generator</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="4 of 5: JSON formatter">
+                                <figure><img src="assets/images/portfolio/toolls-4.webp" width="1600" height="1000" loading="lazy" alt="Toolls JSON formatter showing raw JSON validated and pretty-printed side by side">
+                                    <figcaption>JSON formatter</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Video downloader">
+                                <figure><img src="assets/images/portfolio/toolls-5.webp" width="1600" height="1000" loading="lazy" alt="Toolls Facebook video downloader with supported platforms and service limits">
+                                    <figcaption>Video downloader</figcaption></figure>
+                            </li>
+                        </ul>
+                        <div class="gallery-bar">
+                            <p class="gallery-caption" aria-live="polite">Home</p>
+                            <div class="gallery-nav">
+                                <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen"><i class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                                <span class="gallery-count" aria-hidden="true">1 / 5</span>
+                                <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen"><i class="bx bx-chevron-right" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-kind">Founder, live in public beta</p>
+                        <h3><a href="https://toolls.io" target="_blank" rel="noopener">Toolls</a></h3>
+                        <p>A free online tools site I founded and built. It puts 22 tools in one place: video
+                            downloaders for Facebook, TikTok and Instagram, PDF tools to merge, split, compress,
+                            reorder and watermark, image conversion and compression, a QR code generator, a link
+                            shortener and a JSON formatter. No account needed, and the PDF and image tools run in
+                            the browser, so files never leave the device.</p>
+                        <p class="project-stack">React, Vite, TanStack Query, nginx, Caddy</p>
+                        <a class="project-cta" href="https://toolls.io" target="_blank" rel="noopener">Visit toolls.io <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="group-title">Recent open source</h3>
+            <div class="projects-featured">
+                <article class="project project-lg">
+                    <div class="project-media gallery" role="region" aria-roledescription="carousel" aria-label="DataTalk AI screens">
+                        <ul class="gallery-track" tabindex="0">
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Answer in plain language">
+                                <figure><img src="assets/images/portfolio/datatalk-1.webp" width="1600" height="1000" loading="lazy" alt="DataTalk AI answering which five products sold the most last quarter, with a written summary">
+                                    <figcaption>Answer in plain language</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Chart">
+                                <figure><img src="assets/images/portfolio/datatalk-2.webp" width="1600" height="1000" loading="lazy" alt="DataTalk AI result shown as a horizontal bar chart of units sold per product">
+                                    <figcaption>Chart</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Generated SQL">
+                                <figure><img src="assets/images/portfolio/datatalk-3.webp" width="1600" height="1000" loading="lazy" alt="The SQL query and universal query plan DataTalk AI generated for the question">
+                                    <figcaption>Generated SQL</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Dashboard">
+                                <figure><img src="assets/images/portfolio/datatalk-4.webp" width="1600" height="1000" loading="lazy" alt="DataTalk AI dashboard with monthly revenue, revenue by category, top products and customers by city">
+                                    <figcaption>Dashboard</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Schema explorer">
+                                <figure><img src="assets/images/portfolio/datatalk-5.webp" width="1600" height="1000" loading="lazy" alt="DataTalk AI schema explorer listing tables, fields, indexes and relationships">
+                                    <figcaption>Schema explorer</figcaption></figure>
+                            </li>
+                        </ul>
+                        <div class="gallery-bar">
+                            <p class="gallery-caption" aria-live="polite">Answer in plain language</p>
+                            <div class="gallery-nav">
+                                <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen"><i class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                                <span class="gallery-count" aria-hidden="true">1 / 5</span>
+                                <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen"><i class="bx bx-chevron-right" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-kind">Nov 2026</p>
+                        <h3><a href="https://github.com/BK-KAVIYA/datatalk-ai" target="_blank" rel="noopener">DataTalk
+                                AI</a></h3>
+                        <p>Ask a MySQL or MongoDB database questions in plain language. An LLM plans the query, a
+                            database MCP server checks it is read-only and allowed, and the answer comes back as a
+                            table, chart and summary. Includes dashboards, saved queries, reports, roles and audit
+                            logs.</p>
+                        <p class="project-stack">Java, Spring Boot, React, TypeScript, MongoDB, MySQL, Ollama, MCP,
+                            Docker</p>
+                        <a class="project-cta" href="https://github.com/BK-KAVIYA/datatalk-ai" target="_blank"
+                            rel="noopener"><i class="bx bxl-github" aria-hidden="true"></i> View code</a>
+                    </div>
+                </article>
+
+                <article class="project project-lg">
+                    <div class="project-media gallery" role="region" aria-roledescription="carousel" aria-label="Fill Pro screens">
+                        <ul class="gallery-track" tabindex="0">
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 of 2: Popup and side panel">
+                                <figure><img src="assets/images/portfolio/fillpro-1.webp" width="1600" height="1000" loading="lazy" alt="Fill Pro extension popup and side panel with scan and smart-fill controls">
+                                    <figcaption>Popup and side panel</figcaption></figure>
+                            </li>
+                            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 of 2: Settings">
+                                <figure><img src="assets/images/portfolio/fillpro-2.webp" width="1600" height="1000" loading="lazy" alt="Fill Pro settings page with locale, test scenario, generation mode and theme">
+                                    <figcaption>Settings</figcaption></figure>
+                            </li>
+                        </ul>
+                        <div class="gallery-bar">
+                            <p class="gallery-caption" aria-live="polite">Popup and side panel</p>
+                            <div class="gallery-nav">
+                                <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen"><i class="bx bx-chevron-left" aria-hidden="true"></i></button>
+                                <span class="gallery-count" aria-hidden="true">1 / 2</span>
+                                <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen"><i class="bx bx-chevron-right" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-kind">Nov 2026, published under toolls.io</p>
+                        <h3><a href="https://github.com/BK-KAVIYA/Fill-Pro" target="_blank" rel="noopener">Fill
+                                Pro</a></h3>
+                        <p>A Chrome extension for testing web forms. It reads the page to understand each field,
+                            fills it with realistic, consistent test data, and creates real PDF, Excel and Word files
+                            for upload fields.</p>
+                        <p class="project-stack">TypeScript, React, Chrome Manifest V3, Gemini, Faker, pdf-lib,
+                            Vitest</p>
+                        <a class="project-cta" href="https://github.com/BK-KAVIYA/Fill-Pro" target="_blank"
+                            rel="noopener"><i class="bx bxl-github" aria-hidden="true"></i> View code</a>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="group-title">Earlier work</h3>
+            <div class="projects-grid">
+                <article class="project">
+                    <div class="project-media"><img src="assets/images/portfolio/oneiro-square.webp" width="1080"
+                            height="1080" loading="lazy" alt="Screens from Oneiro, an AI story generator app"></div>
+                    <p class="project-date">Mobile app</p>
+                    <h3>Oneiro, AI story generator</h3>
+                    <p class="project-desc">A mobile app that writes personalised stories with OpenAI, backed by
+                        Spring Boot and Flask microservices.</p>
+                    <p class="project-stack">Spring Boot, Flask, MySQL, microservices, S3, Apple Pay, OpenAI</p>
+                </article>
+
+                <article class="project">
+                    <a class="project-media" href="https://github.com/BK-KAVIYA/Rent-Car-Mobile-Application"
+                        target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img
+                            src="assets/images/portfolio/portfolio-1.webp" width="1080" height="1080" loading="lazy"
+                            alt="SouthernLanka car rental mobile app screens"></a>
+                    <p class="project-date">Jan – Apr 2023</p>
+                    <h3><a href="https://github.com/BK-KAVIYA/Rent-Car-Mobile-Application" target="_blank"
+                            rel="noopener">SouthernLanka car rental</a></h3>
+                    <p class="project-desc">A real-client mobile app and website that run car rentals for Matara
+                        Southern Lanka (Pvt) Ltd.</p>
+                    <p class="project-stack">Java and MySQL (mobile), Spring Boot, Bootstrap, JavaScript (web)</p>
+                </article>
+
+                <article class="project">
+                    <a class="project-media" href="https://github.com/BK-KAVIYA/MERN-Stack_Real-Time-Chat-Application"
+                        target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img
+                            src="assets/images/portfolio/mernstack.webp" width="1080" height="1080" loading="lazy"
+                            alt="Real-time chat application built with the MERN stack"></a>
+                    <p class="project-date">Dec 2023 – Jan 2024</p>
+                    <h3><a href="https://github.com/BK-KAVIYA/MERN-Stack_Real-Time-Chat-Application"
+                            target="_blank" rel="noopener">Real-time chat</a></h3>
+                    <p class="project-desc">Instant messaging with live updates over WebSockets.</p>
+                    <p class="project-stack">MongoDB, Express, React, Node.js, Socket.IO</p>
+                </article>
+
+                <article class="project">
+                    <a class="project-media" href="https://github.com/BK-KAVIYA/Full-Stack-Blog-App--React-Node.js-MySQL"
+                        target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img
+                            src="assets/images/portfolio/blog.webp" width="1080" height="1080" loading="lazy"
+                            alt="Full-stack blog site on a laptop screen"></a>
+                    <p class="project-date">Dec 2023 – Jan 2024</p>
+                    <h3><a href="https://github.com/BK-KAVIYA/Full-Stack-Blog-App--React-Node.js-MySQL"
+                            target="_blank" rel="noopener">Full-stack blog</a></h3>
+                    <p class="project-desc">Write, edit and share posts, with suggestions for similar
+                        articles.</p>
+                    <p class="project-stack">Node.js, React, Express, JWT, MySQL</p>
+                </article>
+
+                <article class="project">
+                    <div class="project-media"><img src="assets/images/portfolio/portfolio-5.webp" width="1080"
+                            height="1080" loading="lazy" alt="Hostel management app screens"></div>
+                    <p class="project-date">University of Ruhuna</p>
+                    <h3>Hostel management system</h3>
+                    <p class="project-desc">A mobile app for managing student hostel records and attendance.</p>
+                </article>
+
+                <article class="project">
+                    <a class="project-media" href="https://nicejob.pages.dev/" target="_blank" rel="noopener"
+                        tabindex="-1" aria-hidden="true"><img src="assets/images/portfolio/nicejob.webp"
+                            width="1080" height="1080" loading="lazy" alt="NiceJOB job portal: job search with filters and a job detail card"></a>
+                    <p class="project-date">Mar 2024 – now</p>
+                    <h3><a href="https://nicejob.pages.dev/" target="_blank" rel="noopener">NiceJOB job portal</a>
+                    </h3>
+                    <p class="project-desc">Job seekers and employers sign up, post and search jobs, and get
+                        personalised recommendations.</p>
+                    <p class="project-stack">MongoDB, Express, React, Node.js, Tailwind CSS</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Recognition -->
+        <section class="section wrap" id="recognition" aria-labelledby="rec-title">
+            <div class="section-head">
+                <h2 id="rec-title" class="section-title">Recognition</h2>
+                <p>Representing Treinetic abroad, awards from university, and badges earned along the way.</p>
+            </div>
+
+            <article class="event">
+                <figure class="event-stand">
+                    <img src="assets/images/achievements/dfs-2026-stand.webp" width="800" height="1088"
+                        loading="lazy"
+                        alt="Kavinda and a Treinetic colleague at the Corewatch stand at Dubai FinTech Summit 2026">
+                </figure>
+                <div class="event-body">
+                    <p class="event-kind">Dubai FinTech Summit 2026, representing Treinetic</p>
+                    <h3>Presenting Corewatch on an international stage</h3>
+                    <p>I represented Treinetic at Dubai FinTech Summit 2026, where we showed Corewatch, our
+                        regulatory supervision platform, to FinTech professionals and industry representatives.
+                        Corewatch helps regulators manage licensing, compliance, financial reporting, inspections
+                        and supervision.</p>
+                    <figure class="event-meet">
+                        <img src="assets/images/achievements/dfs-2026-ambassador.webp" width="480" height="360"
+                            loading="lazy"
+                            alt="The Treinetic team with H.E. Professor Arusha Cooray, Ambassador of Sri Lanka to the United Arab Emirates">
+                        <figcaption>During the visit, we met H.E. Professor Arusha Cooray, Ambassador of Sri Lanka
+                            to the United Arab Emirates.</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <div class="awards">
+                <figure class="award award-gold">
+                    <img src="assets/images/achievements/gold-medal-1000.webp" width="1000" height="1500"
+                        loading="lazy" alt="Kavinda receiving the gold medal at the University of Ruhuna">
+                    <figcaption>
+                        <span class="medal" aria-hidden="true"><i class="bx bxs-medal"></i></span>
+                        <h3>Gold medal, BICT</h3>
+                        <p>Highest GPA in the Department of ICT, University of Ruhuna, with 3.89 out of 4.0.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="award">
+                    <img src="assets/images/achievements/deans-list-800.webp" width="680" height="885" loading="lazy"
+                        alt="Dean's List certificate presentation">
+                    <figcaption>
+                        <h3>Dean’s List</h3>
+                        <p>Best overall academic performance in the Faculty of Technology, 2022/2023.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="award">
+                    <img src="assets/images/achievements/iit-madras-1000.webp" width="1000" height="706"
+                        loading="lazy" alt="University of Ruhuna delegation at IIT Madras">
+                    <figcaption>
+                        <h3>IIT Madras delegate</h3>
+                        <p>Represented the University of Ruhuna on the official visit, April 2024.</p>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <ul class="badges">
+                <li><i class="bx bxl-github" aria-hidden="true"></i>
+                    <div><strong>GitHub Foundations</strong> certified in Git, collaboration and repository
+                        management. May 2024.</div>
+                </li>
+                <li><i class="bx bx-rocket" aria-hidden="true"></i>
+                    <div><strong>Postman API Fundamentals Student Expert</strong> in API testing, mock servers
+                        and documentation. Oct 2023.</div>
+                </li>
+                <li><i class="bx bx-code-curly" aria-hidden="true"></i>
+                    <div><a href="https://www.hackerrank.com/profile/BK_KAVIYA" target="_blank"
+                            rel="noopener"><strong>HackerRank silver badges</strong></a> in Java and problem solving,
+                        Jan 2024. Google Hash Code participant, Sep 2022.</div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Skills -->
+        <section class="section wrap split" id="skills" aria-labelledby="skills-title">
+            <h2 id="skills-title" class="section-title">Skills</h2>
+            <div>
+                <dl class="skills">
+                    <div>
+                        <dt>Back end</dt>
+                        <dd>Java, Spring Boot, Hibernate, Python, Flask, Django, Node.js, Express, Celery, PHP</dd>
+                    </div>
+                    <div>
+                        <dt>APIs &amp; architecture</dt>
+                        <dd>REST API design, microservices, JWT and role-based access, UML (ER, class, sequence,
+                            activity)</dd>
+                    </div>
+                    <div>
+                        <dt>Data</dt>
+                        <dd>MySQL, MongoDB, PL/SQL, Firebase, indexing and query tuning</dd>
+                    </div>
+                    <div>
+                        <dt>Cloud &amp; tools</dt>
+                        <dd>AWS S3, AWS SES, Docker Compose, Caddy, Prometheus, Grafana, GitHub, Postman, JUnit,
+                            Playwright, Figma</dd>
+                    </div>
+                    <div>
+                        <dt>Front end</dt>
+                        <dd>React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS</dd>
+                    </div>
+                    <div>
+                        <dt>AI / ML</dt>
+                        <dd>LLM apps with Ollama, OpenAI and Gemini, Claude Code, agentic prompting, Model Context Protocol (MCP), YOLOv8, OpenCV</dd>
+                    </div>
+                    <div>
+                        <dt>Ways of working</dt>
+                        <dd>Project management, Scrum, requirements and API specs, Agile sprints, code review, mentoring</dd>
+                    </div>
+                </dl>
+
+                <div class="paper">
+                    <h3>Publication</h3>
+                    <p class="paper-title">Road Double Line Violation Detection Using Deep Learning</p>
+                    <p class="paper-meta"><a
+                            href="https://www.tec.ruh.ac.lk/ricit24/wp-content/uploads/2024/11/RICIT%202024%201.pdf"
+                            target="_blank" rel="noopener">RICIT 2024 conference proceedings</a></p>
+                    <p>A YOLOv8 and OpenCV system that spots vehicles crossing double lines in real time. It
+                        reached 90.2% precision and 87.0% recall on more than 2,500 annotated images, and scores
+                        how severe each violation is.</p>
+                </div>
+
+                <h3 class="certs-title">Certifications</h3>
+                <div class="cert-groups">
+                    <section class="cert-group">
+                        <h4>AI and LLMs <span>10</span></h4>
+                        <ul class="certs">
+                            <li><span>Introduction to Claude Cowork<em>Anthropic Claude Academy, Dec 2026</em></span></li>
+                            <li><span>Introduction to Model Context Protocol<em>Anthropic Claude Academy, Dec 2026</em></span></li>
+                            <li><span>Prompting with Agentic Techniques<em>LinkedIn, Dec 2026</em></span></li>
+                            <li><span>Claude Code in Action<em>Anthropic Claude Academy, Nov 2026</em></span></li>
+                            <li><span>Claude Code 101<em>Anthropic Claude Academy, Nov 2026</em></span></li>
+                            <li><span>Claude 101<em>Anthropic Claude Academy, Nov 2026</em></span></li>
+                            <li><span>AI/ML Engineer, Stage 1<em>SLIIT, Jan 2024</em></span><a href="https://code.sliit.org/certificates/esnoqsbo5t" target="_blank" rel="noopener" aria-label="View credential: AI/ML Engineer, Stage 1">View <i class="bx bx-link-external" aria-hidden="true"></i></a></li>
+                            <li><span>Introduction to Large Language Models<em>Google, Nov 2023</em></span></li>
+                            <li><span>Introduction to Generative AI<em>Google, Nov 2023</em></span><a href="https://www.cloudskillsboost.google/public_profiles/4e393369-33fd-4fd8-9e3f-ce4617f7e3b6/badges/6317468" target="_blank" rel="noopener" aria-label="View credential: Introduction to Generative AI">View <i class="bx bx-link-external" aria-hidden="true"></i></a></li>
+                            <li><span>Microsoft Learn AI Challenge<em>Microsoft, Aug 2023</em></span><a href="https://drive.google.com/file/d/1M-sVVTNoANbO9E3PZzxbwLg7tLKp1_Xy/view" target="_blank" rel="noopener" aria-label="View credential: Microsoft Learn AI Challenge">View <i class="bx bx-link-external" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </section>
+                    <section class="cert-group">
+                        <h4>Back end, data and web <span>8</span></h4>
+                        <ul class="certs">
+                            <li><span>Schema Design Patterns<em>MongoDB, Feb 2024</em></span></li>
+                            <li><span>MongoDB CRUD Operations in Node.js<em>MongoDB, Feb 2024</em></span></li>
+                            <li><span>MongoDB Aggregation with Node.js<em>MongoDB, Feb 2024</em></span></li>
+                            <li><span>Node.js Essential Training<em>LinkedIn, Jan 2024</em></span></li>
+                            <li><span>Spring Boot<em>Amigoscode, Nov 2023</em></span></li>
+                            <li><span>Oracle SQL Explorer<em>Oracle, Nov 2023</em></span><a href="https://mylearn.oracle.com/ou/profile-dashboard/Achievements" target="_blank" rel="noopener" aria-label="View credential: Oracle SQL Explorer">View <i class="bx bx-link-external" aria-hidden="true"></i></a></li>
+                            <li><span>JavaScript Essentials<em>Cisco, Nov 2023</em></span><a href="https://www.credly.com/badges/5cbe9bb5-a0c4-4ac7-85c4-3682344396b7/linked_in_profile" target="_blank" rel="noopener" aria-label="View credential: JavaScript Essentials">View <i class="bx bx-link-external" aria-hidden="true"></i></a></li>
+                            <li><span>React JS Tutorial<em>Great Learning, Oct 2023</em></span></li>
+                        </ul>
+                    </section>
+                    <section class="cert-group">
+                        <h4>Cloud and DevOps <span>4</span></h4>
+                        <ul class="certs">
+                            <li><span>Learning Docker<em>LinkedIn, Dec 2026</em></span></li>
+                            <li><span>Docker for Developers<em>LinkedIn, Feb 2024</em></span></li>
+                            <li><span>Azure DevOps for Beginners<em>LinkedIn, Feb 2024</em></span></li>
+                            <li><span>AWS Educate Introduction to Cloud<em>Amazon Web Services, Dec 2023</em></span><a href="https://www.credly.com/badges/2bc43c3f-d3ac-4edd-ae8e-3fe621d08c7b/linked_in_profile" target="_blank" rel="noopener" aria-label="View credential: AWS Educate Introduction to Cloud">View <i class="bx bx-link-external" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </section>
+                    <section class="cert-group">
+                        <h4>Project management <span>3</span></h4>
+                        <ul class="certs">
+                            <li><span>Scrum Foundation Professional Certification (SFPC)<em>CertiProf, Nov 2023</em></span></li>
+                            <li><span>Certificate in Managing Project<em>SLASSCOM, Nov 2023</em></span></li>
+                            <li><span>Basics of Scrum<em>Great Learning, Nov 2023</em></span></li>
+                        </ul>
+                    </section>
+                    <section class="cert-group">
+                        <h4>Security, IoT and career <span>3</span></h4>
+                        <ul class="certs">
+                            <li><span>Introduction to Career Skills in Software Development<em>LinkedIn, Feb 2024</em></span></li>
+                            <li><span>Introduction to IoT<em>Cisco, Nov 2023</em></span></li>
+                            <li><span>Introduction to Cybersecurity<em>Cisco, Nov 2021</em></span><a href="https://www.credly.com/badges/73a40700-4ef0-4f71-ac4a-2360b4ee6f7e/public_url" target="_blank" rel="noopener" aria-label="View credential: Introduction to Cybersecurity">View <i class="bx bx-link-external" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </section>
+                </div>
+                <p class="certs-more">GitHub Foundations, Postman API Fundamentals and Google Hash Code are listed under
+                    <a href="#recognition">Recognition</a>. Every credential, with its ID, is on
+                    <a href="https://www.linkedin.com/in/baladurage-kavinda/details/certifications/" target="_blank"
+                        rel="noopener">LinkedIn</a>.</p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap contact-inner">
+                <div class="contact-text">
+                    <h2 id="contact-title">Have a system that needs building?</h2>
+                    <p>I’m happy to talk about back-end roles, freelance work or a project you’re planning. Email
+                        is the fastest way to reach me.</p>
+                    <a class="contact-email" href="mailto:dilshankavinda371@gmail.com">dilshankavinda371@gmail.com</a>
+                    <p class="contact-phone"><a href="tel:+94788311883">+94 78 831 1883</a> &nbsp;/&nbsp; Matara,
+                        Sri Lanka</p>
+                    <ul class="socials" aria-label="Social profiles">
+                        <li><a href="https://www.linkedin.com/in/baladurage-kavinda" target="_blank" rel="noopener"
+                                aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a></li>
+                        <li><a href="https://github.com/BK-KAVIYA" target="_blank" rel="noopener"
+                                aria-label="GitHub"><i class="bx bxl-github"></i></a></li>
+                        <li><a href="https://twitter.com/BK_KAVIYA" target="_blank" rel="noopener"
+                                aria-label="X (Twitter)"><i class="bx bxl-twitter"></i></a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=100016232133045" target="_blank"
+                                rel="noopener" aria-label="Facebook"><i class="bx bxl-facebook"></i></a></li>
+                        <li><a href="https://instagram.com/bk__kaviya" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="bx bxl-instagram"></i></a></li>
+                        <li><a href="https://www.hackerrank.com/profile/BK_KAVIYA" target="_blank" rel="noopener"
+                                aria-label="HackerRank"><i class="bx bx-code-alt"></i></a></li>
+                    </ul>
+                </div>
+
+                <form class="contact-form" action="https://formspree.io/f/mjvnleqr" method="post">
+                    <input type="hidden" name="_subject" value="New message from kavinda.top">
+                    <label>
+                        <span>Your name</span>
+                        <input type="text" name="name" autocomplete="name" required>
+                    </label>
+                    <label>
+                        <span>Your email</span>
+                        <input type="email" name="email" autocomplete="email" required>
+                    </label>
+                    <label>
+                        <span>Message</span>
+                        <textarea name="message" rows="5" required></textarea>
+                    </label>
+                    <button class="btn btn-light" type="submit">Send message</button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>© <span id="year">2026</span> Baladurage Kavinda</p>
+            <a href="#top">Back to top <i class="bx bx-up-arrow-alt" aria-hidden="true"></i></a>
         </div>
     </footer>
-    <!-- //footer -->
 
-    <!-- Js scripts -->
-    <!-- move top -->
-    <button onclick="topFunction()" id="movetop" title="Go to top">
-        <span class="fas fa-level-up-alt" aria-hidden="true"></span>
-    </button>
-    <script>
-        // When the user scrolls down 20px from the top of the document, show the button
-        window.onscroll = function () {
-            scrollFunction()
-        };
-
-        function scrollFunction() {
-            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-                document.getElementById("movetop").style.display = "block";
-            } else {
-                document.getElementById("movetop").style.display = "none";
-            }
-        }
-
-        // When the user clicks on the button, scroll to the top of the document
-        function topFunction() {
-            document.body.scrollTop = 0;
-            document.documentElement.scrollTop = 0;
-        }
-    </script>
-    <!-- //move top -->
-
-    <!-- common jquery plugin -->
-    <script src="assets/js/jquery-3.3.1.min.js"></script>
-    <!-- //common jquery plugin -->
-
-    <!-- libhtbox -->
-    <script src="assets/js/lightbox-plus-jquery.min.js"></script>
-    <!-- libhtbox -->
-
-    <!-- testimonials owlcarousel -->
-    <script src="assets/js/owl.carousel.js"></script>
-    <script>
-        $(document).ready(function () {
-            $('.owl-two').owlCarousel({
-                loop: true,
-                margin: 30,
-                nav: false,
-                responsiveClass: true,
-                autoplay: true,
-                autoplayTimeout: 5000,
-                autoplaySpeed: 1000,
-                autoplayHoverPause: false,
-                responsive: {
-                    0: {
-                        items: 1,
-                        nav: false
-                    },
-                    480: {
-                        items: 1,
-                        nav: false
-                    },
-                    667: {
-                        items: 1,
-                        nav: false
-                    },
-                    1000: {
-                        items: 1,
-                        nav: false
-                    }
-                }
-            })
-        })
-    </script>
-    <!-- //script for Testimonials-->
-
-    <!-- theme switch js (light and dark)-->
-    <script src="assets/js/theme-change.js"></script>
-    <!-- //theme switch js (light and dark)-->
-
-    <!-- MENU-JS -->
-    <script>
-        $(window).on("scroll", function () {
-            var scroll = $(window).scrollTop();
-
-            if (scroll >= 80) {
-                $("#site-header").addClass("nav-fixed");
-            } else {
-                $("#site-header").removeClass("nav-fixed");
-            }
-        });
-
-        //Main navigation Active Class Add Remove
-        $(".navbar-toggler").on("click", function () {
-            $("header").toggleClass("active");
-        });
-        $(document).on("ready", function () {
-            if ($(window).width() > 991) {
-                $("header").removeClass("active");
-            }
-            $(window).on("resize", function () {
-                if ($(window).width() > 991) {
-                    $("header").removeClass("active");
-                }
-            });
-        });
-    </script>
-    <!-- //MENU-JS -->
-
-    <!-- disable body scroll which navbar is in active -->
-    <script>
-        $(function () {
-            $('.navbar-toggler').click(function () {
-                $('body').toggleClass('noscroll');
-            })
-        });
-
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
-    <!-- //disable body scroll which navbar is in active -->
-
-    <!-- bootstrap -->
-    <script src="assets/js/bootstrap.min.js"></script>
-    <!-- //bootstrap -->
-    <!-- //Js scripts -->
+    <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>
